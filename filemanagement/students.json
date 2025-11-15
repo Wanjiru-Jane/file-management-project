@@ -1,0 +1,27 @@
+[
+    {
+        "id": "S001",
+        "name": "Alice",
+        "scores": [80, 90, 70]
+    },
+    {
+        "id": "S002",
+        "name": "Bob",
+        "scores": [60, 75]
+    },
+    {
+        "id": "S003",
+        "name": "Charles",
+        "scores": [85, 88, 92, 80]
+    },
+    {
+        "id": "S004",
+        "name": "Diana",
+        "scores": [50, 65, 70]
+    },
+    {
+        "id": "S005",
+        "name": "Evelyn",
+        "scores": [95, 98, 100]
+    }
+]
